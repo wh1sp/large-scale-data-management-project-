@@ -1,0 +1,101 @@
+type_id,game_class
+1,Arcanist
+2,Berserker
+3,Bard
+4,Beastmaster
+5,Cleric
+6,Duelist
+7,Druid
+8,Elementalist
+9,Enchanter
+10,Fighter
+11,Guardian
+12,Gunslinger
+13,Hexblade
+14,Hunter
+15,Illusionist
+16,Knight
+17,Lancer
+18,Monk
+19,Necromancer
+20,Oracle
+21,Paladin
+22,Ranger
+23,Rogue
+24,Runesmith
+25,Samurai
+26,Shaman
+27,Shadowblade
+28,Sorcerer
+29,Spellblade
+30,Summoner
+31,Templar
+32,Thief
+33,Warlock
+34,Warrior
+35,Witch
+36,Wizard
+37,Arcanist Variant 2
+38,Berserker Variant 2
+39,Bard Variant 2
+40,Beastmaster Variant 2
+41,Cleric Variant 2
+42,Duelist Variant 2
+43,Druid Variant 2
+44,Elementalist Variant 2
+45,Enchanter Variant 2
+46,Fighter Variant 2
+47,Guardian Variant 2
+48,Gunslinger Variant 2
+49,Hexblade Variant 2
+50,Hunter Variant 2
+51,Illusionist Variant 2
+52,Knight Variant 2
+53,Lancer Variant 2
+54,Monk Variant 2
+55,Necromancer Variant 2
+56,Oracle Variant 2
+57,Paladin Variant 2
+58,Ranger Variant 2
+59,Rogue Variant 2
+60,Runesmith Variant 2
+61,Samurai Variant 2
+62,Shaman Variant 2
+63,Shadowblade Variant 2
+64,Sorcerer Variant 2
+65,Spellblade Variant 2
+66,Summoner Variant 2
+67,Templar Variant 2
+68,Thief Variant 2
+69,Warlock Variant 2
+70,Warrior Variant 2
+71,Witch Variant 2
+72,Wizard Variant 2
+73,Arcanist Variant 3
+74,Berserker Variant 3
+75,Bard Variant 3
+76,Beastmaster Variant 3
+77,Cleric Variant 3
+78,Duelist Variant 3
+79,Druid Variant 3
+80,Elementalist Variant 3
+81,Enchanter Variant 3
+82,Fighter Variant 3
+83,Guardian Variant 3
+84,Gunslinger Variant 3
+85,Hexblade Variant 3
+86,Hunter Variant 3
+87,Illusionist Variant 3
+88,Knight Variant 3
+89,Lancer Variant 3
+90,Monk Variant 3
+91,Necromancer Variant 3
+92,Oracle Variant 3
+93,Paladin Variant 3
+94,Ranger Variant 3
+95,Rogue Variant 3
+96,Runesmith Variant 3
+97,Samurai Variant 3
+98,Shaman Variant 3
+99,Shadowblade Variant 3
+100,Sorcerer Variant 3

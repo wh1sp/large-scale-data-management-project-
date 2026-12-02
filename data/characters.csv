@@ -1,0 +1,181 @@
+character_id,name,description,user_id,type_id,race_id,level,experience
+1,Pella Ironwood,Generated sample character #1; an adventurer in the RPG catalog.,27,91,48,5,63804
+2,Dara Dawnreach,Generated sample character #2; an adventurer in the RPG catalog.,79,74,15,15,192119
+3,Ari Mistvale,Generated sample character #3; an adventurer in the RPG catalog.,89,97,26,10,132641
+4,Vara Ravencrest,Generated sample character #4; an adventurer in the RPG catalog.,77,1,61,74,75957
+5,Cael Stonebrook,Generated sample character #5; an adventurer in the RPG catalog.,60,80,41,15,55035
+6,Jora Frostmere,Generated sample character #6; an adventurer in the RPG catalog.,3,31,55,55,72915
+7,Dara Brightwater,Generated sample character #7; an adventurer in the RPG catalog.,109,100,5,37,132199
+8,Uven Mistvale,Generated sample character #8; an adventurer in the RPG catalog.,83,82,64,49,126525
+9,Xara Frostmere,Generated sample character #9; an adventurer in the RPG catalog.,6,63,11,72,209854
+10,Dara Ironwood,Generated sample character #10; an adventurer in the RPG catalog.,8,72,91,45,9473
+11,Wren Ashford,Generated sample character #11; an adventurer in the RPG catalog.,75,98,39,52,162405
+12,Quin the North,Generated sample character #12; an adventurer in the RPG catalog.,106,23,16,40,234308
+13,Eryn of Emberfall,Generated sample character #13; an adventurer in the RPG catalog.,98,58,37,12,44694
+14,Fenn Ravencrest,Generated sample character #14; an adventurer in the RPG catalog.,20,99,36,45,74268
+15,Talia of Emberfall,Generated sample character #15; an adventurer in the RPG catalog.,27,57,90,80,195283
+16,Galen Brightwater,Generated sample character #16; an adventurer in the RPG catalog.,73,89,97,2,42074
+17,Hara Greenhollow,Generated sample character #17; an adventurer in the RPG catalog.,42,42,77,48,20434
+18,Ilyan the Vale,Generated sample character #18; an adventurer in the RPG catalog.,104,29,17,8,203231
+19,Cael the Vale,Generated sample character #19; an adventurer in the RPG catalog.,117,40,81,43,119372
+20,Xara Ashford,Generated sample character #20; an adventurer in the RPG catalog.,52,52,66,60,30191
+21,Yorin Stonebrook,Generated sample character #21; an adventurer in the RPG catalog.,70,24,14,42,4269
+22,Hara Mistvale,Generated sample character #22; an adventurer in the RPG catalog.,74,14,99,7,128210
+23,Neris Nightmere,Generated sample character #23; an adventurer in the RPG catalog.,12,34,17,78,207757
+24,Ari Mistvale,Generated sample character #24; an adventurer in the RPG catalog.,23,35,4,8,14158
+25,Hara Ashford,Generated sample character #25; an adventurer in the RPG catalog.,102,100,83,22,3968
+26,Quin Sunspire,Generated sample character #26; an adventurer in the RPG catalog.,107,81,83,5,174583
+27,Jora Ironwood,Generated sample character #27; an adventurer in the RPG catalog.,82,94,71,59,227280
+28,Uven Stonebrook,Generated sample character #28; an adventurer in the RPG catalog.,109,38,96,9,128906
+29,Borin Ravencrest,Generated sample character #29; an adventurer in the RPG catalog.,51,83,39,9,126341
+30,Neris the Vale,Generated sample character #30; an adventurer in the RPG catalog.,106,16,50,33,57278
+31,Orin Greenhollow,Generated sample character #31; an adventurer in the RPG catalog.,84,56,100,52,25415
+32,Galen the North,Generated sample character #32; an adventurer in the RPG catalog.,63,59,83,73,186231
+33,Dara Starwatch,Generated sample character #33; an adventurer in the RPG catalog.,79,47,43,27,67410
+34,Galen Ironwood,Generated sample character #34; an adventurer in the RPG catalog.,47,93,52,18,133114
+35,Quin Greenhollow,Generated sample character #35; an adventurer in the RPG catalog.,110,89,44,6,99445
+36,Dara Nightmere,Generated sample character #36; an adventurer in the RPG catalog.,39,48,48,50,54333
+37,Yorin Greenhollow,Generated sample character #37; an adventurer in the RPG catalog.,25,91,98,78,59969
+38,Pella Starwatch,Generated sample character #38; an adventurer in the RPG catalog.,51,61,77,18,136779
+39,Rhea Ironwood,Generated sample character #39; an adventurer in the RPG catalog.,56,45,61,61,57243
+40,Eryn Nightmere,Generated sample character #40; an adventurer in the RPG catalog.,116,47,7,61,229510
+41,Kest Mistvale,Generated sample character #41; an adventurer in the RPG catalog.,52,86,93,58,12979
+42,Marek Greenhollow,Generated sample character #42; an adventurer in the RPG catalog.,19,49,11,4,7574
+43,Kest Nightmere,Generated sample character #43; an adventurer in the RPG catalog.,106,35,77,78,93139
+44,Jora Frostmere,Generated sample character #44; an adventurer in the RPG catalog.,102,46,84,6,119993
+45,Wren Ashford,Generated sample character #45; an adventurer in the RPG catalog.,9,67,11,8,249639
+46,Borin Dawnreach,Generated sample character #46; an adventurer in the RPG catalog.,87,53,91,75,177592
+47,Yorin Ironwood,Generated sample character #47; an adventurer in the RPG catalog.,80,71,71,77,239758
+48,Liora Ashford,Generated sample character #48; an adventurer in the RPG catalog.,52,89,59,56,242088
+49,Uven the Vale,Generated sample character #49; an adventurer in the RPG catalog.,101,9,72,3,101270
+50,Talia Starwatch,Generated sample character #50; an adventurer in the RPG catalog.,84,78,48,13,122553
+51,Fenn of Emberfall,Generated sample character #51; an adventurer in the RPG catalog.,26,15,67,65,119704
+52,Ilyan of Emberfall,Generated sample character #52; an adventurer in the RPG catalog.,3,62,67,17,204273
+53,Pella Nightmere,Generated sample character #53; an adventurer in the RPG catalog.,76,15,90,76,118603
+54,Talia of Emberfall,Generated sample character #54; an adventurer in the RPG catalog.,2,45,20,26,207429
+55,Rhea Nightmere,Generated sample character #55; an adventurer in the RPG catalog.,74,41,27,70,82742
+56,Talia Frostmere,Generated sample character #56; an adventurer in the RPG catalog.,97,11,95,19,126323
+57,Borin Sunspire,Generated sample character #57; an adventurer in the RPG catalog.,48,20,93,73,11731
+58,Fenn Sunspire,Generated sample character #58; an adventurer in the RPG catalog.,118,99,88,9,206242
+59,Vara Greenhollow,Generated sample character #59; an adventurer in the RPG catalog.,38,29,74,62,64397
+60,Kest Mistvale,Generated sample character #60; an adventurer in the RPG catalog.,37,88,67,67,230587
+61,Neris Frostmere,Generated sample character #61; an adventurer in the RPG catalog.,70,82,30,71,227022
+62,Quin Nightmere,Generated sample character #62; an adventurer in the RPG catalog.,84,93,31,53,139390
+63,Dara Ravencrest,Generated sample character #63; an adventurer in the RPG catalog.,64,38,97,57,67174
+64,Rhea Stonebrook,Generated sample character #64; an adventurer in the RPG catalog.,100,46,9,31,92464
+65,Hara Starwatch,Generated sample character #65; an adventurer in the RPG catalog.,16,95,2,9,130458
+66,Vara Greenhollow,Generated sample character #66; an adventurer in the RPG catalog.,49,29,25,16,161135
+67,Marek Greenhollow,Generated sample character #67; an adventurer in the RPG catalog.,14,54,33,76,180404
+68,Pella Sunspire,Generated sample character #68; an adventurer in the RPG catalog.,13,28,10,18,83052
+69,Talia Frostmere,Generated sample character #69; an adventurer in the RPG catalog.,58,90,58,14,36066
+70,Hara Nightmere,Generated sample character #70; an adventurer in the RPG catalog.,47,38,82,50,191492
+71,Eryn Dawnreach,Generated sample character #71; an adventurer in the RPG catalog.,5,31,86,49,188529
+72,Quin Mistvale,Generated sample character #72; an adventurer in the RPG catalog.,72,89,39,33,123105
+73,Soren Mistvale,Generated sample character #73; an adventurer in the RPG catalog.,85,32,15,46,22309
+74,Quin Stonebrook,Generated sample character #74; an adventurer in the RPG catalog.,70,42,30,48,140537
+75,Hara Ironwood,Generated sample character #75; an adventurer in the RPG catalog.,98,33,94,79,56693
+76,Yorin Ashford,Generated sample character #76; an adventurer in the RPG catalog.,31,90,27,52,16444
+77,Ari Ironwood,Generated sample character #77; an adventurer in the RPG catalog.,108,75,17,34,216755
+78,Borin Ironwood,Generated sample character #78; an adventurer in the RPG catalog.,102,30,55,14,158624
+79,Orin Starwatch,Generated sample character #79; an adventurer in the RPG catalog.,63,36,99,11,226575
+80,Rhea the Vale,Generated sample character #80; an adventurer in the RPG catalog.,36,40,44,16,24210
+81,Uven Dawnreach,Generated sample character #81; an adventurer in the RPG catalog.,17,11,66,77,58188
+82,Jora Ashford,Generated sample character #82; an adventurer in the RPG catalog.,13,7,87,25,16772
+83,Fenn Ironwood,Generated sample character #83; an adventurer in the RPG catalog.,117,44,2,42,189229
+84,Kest Frostmere,Generated sample character #84; an adventurer in the RPG catalog.,51,94,73,3,109191
+85,Ilyan Ashford,Generated sample character #85; an adventurer in the RPG catalog.,73,69,54,59,221785
+86,Wren Dawnreach,Generated sample character #86; an adventurer in the RPG catalog.,20,60,30,27,37749
+87,Xara Dawnreach,Generated sample character #87; an adventurer in the RPG catalog.,57,8,97,70,63860
+88,Jora Sunspire,Generated sample character #88; an adventurer in the RPG catalog.,56,54,43,75,46165
+89,Cael Greenhollow,Generated sample character #89; an adventurer in the RPG catalog.,91,33,54,35,148132
+90,Liora Mistvale,Generated sample character #90; an adventurer in the RPG catalog.,39,74,14,46,139516
+91,Orin Ashford,Generated sample character #91; an adventurer in the RPG catalog.,60,75,74,73,141722
+92,Wren Dawnreach,Generated sample character #92; an adventurer in the RPG catalog.,108,26,10,18,78673
+93,Wren Ashford,Generated sample character #93; an adventurer in the RPG catalog.,66,96,16,9,247311
+94,Hara Dawnreach,Generated sample character #94; an adventurer in the RPG catalog.,60,3,38,32,58938
+95,Dara Greenhollow,Generated sample character #95; an adventurer in the RPG catalog.,106,12,53,67,128286
+96,Wren Ironwood,Generated sample character #96; an adventurer in the RPG catalog.,46,22,27,24,238731
+97,Rhea Ironwood,Generated sample character #97; an adventurer in the RPG catalog.,86,8,42,4,167454
+98,Borin Mistvale,Generated sample character #98; an adventurer in the RPG catalog.,113,82,5,21,110488
+99,Kest Brightwater,Generated sample character #99; an adventurer in the RPG catalog.,97,25,50,78,116953
+100,Borin Ravencrest,Generated sample character #100; an adventurer in the RPG catalog.,45,26,86,57,88005
+101,Jora Ironwood,Generated sample character #101; an adventurer in the RPG catalog.,17,14,80,68,199499
+102,Borin Ironwood,Generated sample character #102; an adventurer in the RPG catalog.,38,45,68,52,82173
+103,Xara Frostmere,Generated sample character #103; an adventurer in the RPG catalog.,54,24,28,35,214031
+104,Uven Mistvale,Generated sample character #104; an adventurer in the RPG catalog.,27,43,13,48,69430
+105,Wren Starwatch,Generated sample character #105; an adventurer in the RPG catalog.,69,17,58,54,9355
+106,Uven the North,Generated sample character #106; an adventurer in the RPG catalog.,73,23,9,26,44580
+107,Eryn the Vale,Generated sample character #107; an adventurer in the RPG catalog.,10,23,79,39,202087
+108,Ari the North,Generated sample character #108; an adventurer in the RPG catalog.,58,75,43,4,67522
+109,Vara Ravencrest,Generated sample character #109; an adventurer in the RPG catalog.,56,12,27,12,215688
+110,Wren Sunspire,Generated sample character #110; an adventurer in the RPG catalog.,29,69,92,5,151098
+111,Rhea Greenhollow,Generated sample character #111; an adventurer in the RPG catalog.,97,44,35,35,85959
+112,Yorin Stonebrook,Generated sample character #112; an adventurer in the RPG catalog.,111,43,30,28,228454
+113,Ari Stonebrook,Generated sample character #113; an adventurer in the RPG catalog.,106,56,20,51,180556
+114,Galen the Vale,Generated sample character #114; an adventurer in the RPG catalog.,119,68,63,61,77246
+115,Yorin Greenhollow,Generated sample character #115; an adventurer in the RPG catalog.,19,85,96,7,203216
+116,Liora Mistvale,Generated sample character #116; an adventurer in the RPG catalog.,23,18,12,23,165804
+117,Ari Brightwater,Generated sample character #117; an adventurer in the RPG catalog.,33,72,12,67,153042
+118,Talia Greenhollow,Generated sample character #118; an adventurer in the RPG catalog.,71,4,37,69,200283
+119,Quin the Vale,Generated sample character #119; an adventurer in the RPG catalog.,45,64,75,62,169183
+120,Dara Dawnreach,Generated sample character #120; an adventurer in the RPG catalog.,116,65,79,6,128984
+121,Galen Greenhollow,Generated sample character #121; an adventurer in the RPG catalog.,25,90,30,9,127930
+122,Borin Ravencrest,Generated sample character #122; an adventurer in the RPG catalog.,8,27,66,28,32827
+123,Fenn Ironwood,Generated sample character #123; an adventurer in the RPG catalog.,2,30,60,32,48544
+124,Ilyan Ashford,Generated sample character #124; an adventurer in the RPG catalog.,98,79,72,29,76995
+125,Eryn the North,Generated sample character #125; an adventurer in the RPG catalog.,119,20,19,44,160100
+126,Galen of Emberfall,Generated sample character #126; an adventurer in the RPG catalog.,9,45,36,41,69046
+127,Wren the North,Generated sample character #127; an adventurer in the RPG catalog.,116,47,16,73,17667
+128,Quin Stonebrook,Generated sample character #128; an adventurer in the RPG catalog.,72,55,54,57,234628
+129,Borin Stonebrook,Generated sample character #129; an adventurer in the RPG catalog.,18,44,74,40,69389
+130,Hara Sunspire,Generated sample character #130; an adventurer in the RPG catalog.,72,93,49,32,194722
+131,Jora Brightwater,Generated sample character #131; an adventurer in the RPG catalog.,54,81,47,3,52449
+132,Jora Frostmere,Generated sample character #132; an adventurer in the RPG catalog.,108,53,88,44,119837
+133,Wren the Vale,Generated sample character #133; an adventurer in the RPG catalog.,46,77,60,24,43492
+134,Marek Ravencrest,Generated sample character #134; an adventurer in the RPG catalog.,95,64,18,34,198623
+135,Kest Dawnreach,Generated sample character #135; an adventurer in the RPG catalog.,12,4,87,42,32658
+136,Wren Ashford,Generated sample character #136; an adventurer in the RPG catalog.,25,89,57,36,102328
+137,Orin Ravencrest,Generated sample character #137; an adventurer in the RPG catalog.,112,43,98,21,173140
+138,Rhea Stonebrook,Generated sample character #138; an adventurer in the RPG catalog.,91,18,81,38,37087
+139,Borin Stonebrook,Generated sample character #139; an adventurer in the RPG catalog.,103,18,57,31,199262
+140,Orin Ravencrest,Generated sample character #140; an adventurer in the RPG catalog.,28,46,48,9,230259
+141,Eryn Nightmere,Generated sample character #141; an adventurer in the RPG catalog.,69,78,16,73,136130
+142,Borin the North,Generated sample character #142; an adventurer in the RPG catalog.,50,52,26,48,174117
+143,Pella Frostmere,Generated sample character #143; an adventurer in the RPG catalog.,41,35,94,15,111528
+144,Wren Nightmere,Generated sample character #144; an adventurer in the RPG catalog.,95,51,74,33,79754
+145,Soren Frostmere,Generated sample character #145; an adventurer in the RPG catalog.,90,47,88,47,163771
+146,Pella Sunspire,Generated sample character #146; an adventurer in the RPG catalog.,13,18,59,9,21483
+147,Pella Ashford,Generated sample character #147; an adventurer in the RPG catalog.,50,11,36,55,80344
+148,Uven the Vale,Generated sample character #148; an adventurer in the RPG catalog.,41,6,82,36,69527
+149,Ilyan Nightmere,Generated sample character #149; an adventurer in the RPG catalog.,70,22,51,13,178855
+150,Talia the North,Generated sample character #150; an adventurer in the RPG catalog.,66,39,35,54,59600
+151,Wren Ironwood,Generated sample character #151; an adventurer in the RPG catalog.,17,34,48,69,65402
+152,Zella Sunspire,Generated sample character #152; an adventurer in the RPG catalog.,37,97,13,32,95587
+153,Borin Stonebrook,Generated sample character #153; an adventurer in the RPG catalog.,61,72,46,1,83061
+154,Galen Nightmere,Generated sample character #154; an adventurer in the RPG catalog.,50,95,86,45,249641
+155,Neris of Emberfall,Generated sample character #155; an adventurer in the RPG catalog.,25,99,14,66,74198
+156,Fenn Sunspire,Generated sample character #156; an adventurer in the RPG catalog.,107,63,83,7,201556
+157,Rhea Mistvale,Generated sample character #157; an adventurer in the RPG catalog.,55,2,95,19,36367
+158,Kest the North,Generated sample character #158; an adventurer in the RPG catalog.,120,30,68,33,235936
+159,Orin Sunspire,Generated sample character #159; an adventurer in the RPG catalog.,119,74,67,79,139612
+160,Eryn Frostmere,Generated sample character #160; an adventurer in the RPG catalog.,99,19,63,41,30294
+161,Neris Starwatch,Generated sample character #161; an adventurer in the RPG catalog.,48,1,45,70,42885
+162,Fenn Starwatch,Generated sample character #162; an adventurer in the RPG catalog.,112,75,43,64,115778
+163,Xara Greenhollow,Generated sample character #163; an adventurer in the RPG catalog.,2,28,46,47,44424
+164,Neris Stonebrook,Generated sample character #164; an adventurer in the RPG catalog.,96,84,55,60,13989
+165,Yorin Frostmere,Generated sample character #165; an adventurer in the RPG catalog.,11,11,56,7,248730
+166,Galen the Vale,Generated sample character #166; an adventurer in the RPG catalog.,41,36,17,63,68258
+167,Kest Brightwater,Generated sample character #167; an adventurer in the RPG catalog.,72,31,85,44,90910
+168,Neris Starwatch,Generated sample character #168; an adventurer in the RPG catalog.,29,46,30,40,52706
+169,Zella Ironwood,Generated sample character #169; an adventurer in the RPG catalog.,110,60,65,34,197145
+170,Zella Greenhollow,Generated sample character #170; an adventurer in the RPG catalog.,51,90,80,57,70111
+171,Neris Mistvale,Generated sample character #171; an adventurer in the RPG catalog.,101,8,86,19,64571
+172,Jora Frostmere,Generated sample character #172; an adventurer in the RPG catalog.,67,83,96,34,61294
+173,Talia of Emberfall,Generated sample character #173; an adventurer in the RPG catalog.,44,14,58,24,148807
+174,Vara Dawnreach,Generated sample character #174; an adventurer in the RPG catalog.,43,2,28,52,82202
+175,Ari of Emberfall,Generated sample character #175; an adventurer in the RPG catalog.,75,91,34,1,36333
+176,Orin of Emberfall,Generated sample character #176; an adventurer in the RPG catalog.,104,24,11,18,107564
+177,Quin the Vale,Generated sample character #177; an adventurer in the RPG catalog.,98,88,34,12,121509
+178,Soren Nightmere,Generated sample character #178; an adventurer in the RPG catalog.,8,79,70,38,34943
+179,Liora Mistvale,Generated sample character #179; an adventurer in the RPG catalog.,30,41,93,67,154948
+180,Xara Frostmere,Generated sample character #180; an adventurer in the RPG catalog.,33,47,80,51,243529

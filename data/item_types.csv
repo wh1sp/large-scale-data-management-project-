@@ -1,0 +1,101 @@
+item_type_id,name,description
+1,Weapon - Basic,Catalog category for weapon items (basic variant).
+2,Armor - Basic,Catalog category for armor items (basic variant).
+3,Potion - Basic,Catalog category for potion items (basic variant).
+4,Food - Basic,Catalog category for food items (basic variant).
+5,Material - Basic,Catalog category for material items (basic variant).
+6,Quest Object - Basic,Catalog category for quest object items (basic variant).
+7,Accessory - Basic,Catalog category for accessory items (basic variant).
+8,Tool - Basic,Catalog category for tool items (basic variant).
+9,Scroll - Basic,Catalog category for scroll items (basic variant).
+10,Gem - Basic,Catalog category for gem items (basic variant).
+11,Weapon - Advanced,Catalog category for weapon items (advanced variant).
+12,Armor - Advanced,Catalog category for armor items (advanced variant).
+13,Potion - Advanced,Catalog category for potion items (advanced variant).
+14,Food - Advanced,Catalog category for food items (advanced variant).
+15,Material - Advanced,Catalog category for material items (advanced variant).
+16,Quest Object - Advanced,Catalog category for quest object items (advanced variant).
+17,Accessory - Advanced,Catalog category for accessory items (advanced variant).
+18,Tool - Advanced,Catalog category for tool items (advanced variant).
+19,Scroll - Advanced,Catalog category for scroll items (advanced variant).
+20,Gem - Advanced,Catalog category for gem items (advanced variant).
+21,Weapon - Ancient,Catalog category for weapon items (ancient variant).
+22,Armor - Ancient,Catalog category for armor items (ancient variant).
+23,Potion - Ancient,Catalog category for potion items (ancient variant).
+24,Food - Ancient,Catalog category for food items (ancient variant).
+25,Material - Ancient,Catalog category for material items (ancient variant).
+26,Quest Object - Ancient,Catalog category for quest object items (ancient variant).
+27,Accessory - Ancient,Catalog category for accessory items (ancient variant).
+28,Tool - Ancient,Catalog category for tool items (ancient variant).
+29,Scroll - Ancient,Catalog category for scroll items (ancient variant).
+30,Gem - Ancient,Catalog category for gem items (ancient variant).
+31,Weapon - Arcane,Catalog category for weapon items (arcane variant).
+32,Armor - Arcane,Catalog category for armor items (arcane variant).
+33,Potion - Arcane,Catalog category for potion items (arcane variant).
+34,Food - Arcane,Catalog category for food items (arcane variant).
+35,Material - Arcane,Catalog category for material items (arcane variant).
+36,Quest Object - Arcane,Catalog category for quest object items (arcane variant).
+37,Accessory - Arcane,Catalog category for accessory items (arcane variant).
+38,Tool - Arcane,Catalog category for tool items (arcane variant).
+39,Scroll - Arcane,Catalog category for scroll items (arcane variant).
+40,Gem - Arcane,Catalog category for gem items (arcane variant).
+41,Weapon - Ceremonial,Catalog category for weapon items (ceremonial variant).
+42,Armor - Ceremonial,Catalog category for armor items (ceremonial variant).
+43,Potion - Ceremonial,Catalog category for potion items (ceremonial variant).
+44,Food - Ceremonial,Catalog category for food items (ceremonial variant).
+45,Material - Ceremonial,Catalog category for material items (ceremonial variant).
+46,Quest Object - Ceremonial,Catalog category for quest object items (ceremonial variant).
+47,Accessory - Ceremonial,Catalog category for accessory items (ceremonial variant).
+48,Tool - Ceremonial,Catalog category for tool items (ceremonial variant).
+49,Scroll - Ceremonial,Catalog category for scroll items (ceremonial variant).
+50,Gem - Ceremonial,Catalog category for gem items (ceremonial variant).
+51,Weapon - Crafted,Catalog category for weapon items (crafted variant).
+52,Armor - Crafted,Catalog category for armor items (crafted variant).
+53,Potion - Crafted,Catalog category for potion items (crafted variant).
+54,Food - Crafted,Catalog category for food items (crafted variant).
+55,Material - Crafted,Catalog category for material items (crafted variant).
+56,Quest Object - Crafted,Catalog category for quest object items (crafted variant).
+57,Accessory - Crafted,Catalog category for accessory items (crafted variant).
+58,Tool - Crafted,Catalog category for tool items (crafted variant).
+59,Scroll - Crafted,Catalog category for scroll items (crafted variant).
+60,Gem - Crafted,Catalog category for gem items (crafted variant).
+61,Weapon - Defensive,Catalog category for weapon items (defensive variant).
+62,Armor - Defensive,Catalog category for armor items (defensive variant).
+63,Potion - Defensive,Catalog category for potion items (defensive variant).
+64,Food - Defensive,Catalog category for food items (defensive variant).
+65,Material - Defensive,Catalog category for material items (defensive variant).
+66,Quest Object - Defensive,Catalog category for quest object items (defensive variant).
+67,Accessory - Defensive,Catalog category for accessory items (defensive variant).
+68,Tool - Defensive,Catalog category for tool items (defensive variant).
+69,Scroll - Defensive,Catalog category for scroll items (defensive variant).
+70,Gem - Defensive,Catalog category for gem items (defensive variant).
+71,Weapon - Elemental,Catalog category for weapon items (elemental variant).
+72,Armor - Elemental,Catalog category for armor items (elemental variant).
+73,Potion - Elemental,Catalog category for potion items (elemental variant).
+74,Food - Elemental,Catalog category for food items (elemental variant).
+75,Material - Elemental,Catalog category for material items (elemental variant).
+76,Quest Object - Elemental,Catalog category for quest object items (elemental variant).
+77,Accessory - Elemental,Catalog category for accessory items (elemental variant).
+78,Tool - Elemental,Catalog category for tool items (elemental variant).
+79,Scroll - Elemental,Catalog category for scroll items (elemental variant).
+80,Gem - Elemental,Catalog category for gem items (elemental variant).
+81,Weapon - Enchanted,Catalog category for weapon items (enchanted variant).
+82,Armor - Enchanted,Catalog category for armor items (enchanted variant).
+83,Potion - Enchanted,Catalog category for potion items (enchanted variant).
+84,Food - Enchanted,Catalog category for food items (enchanted variant).
+85,Material - Enchanted,Catalog category for material items (enchanted variant).
+86,Quest Object - Enchanted,Catalog category for quest object items (enchanted variant).
+87,Accessory - Enchanted,Catalog category for accessory items (enchanted variant).
+88,Tool - Enchanted,Catalog category for tool items (enchanted variant).
+89,Scroll - Enchanted,Catalog category for scroll items (enchanted variant).
+90,Gem - Enchanted,Catalog category for gem items (enchanted variant).
+91,Weapon - Field,Catalog category for weapon items (field variant).
+92,Armor - Field,Catalog category for armor items (field variant).
+93,Potion - Field,Catalog category for potion items (field variant).
+94,Food - Field,Catalog category for food items (field variant).
+95,Material - Field,Catalog category for material items (field variant).
+96,Quest Object - Field,Catalog category for quest object items (field variant).
+97,Accessory - Field,Catalog category for accessory items (field variant).
+98,Tool - Field,Catalog category for tool items (field variant).
+99,Scroll - Field,Catalog category for scroll items (field variant).
+100,Gem - Field,Catalog category for gem items (field variant).

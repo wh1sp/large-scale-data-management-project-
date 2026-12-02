@@ -1,0 +1,241 @@
+item_id,name,description,item_type_id,rarity_id
+1,Iron Sword,Sample item #1: iron sword used for demonstration and query testing.,26,60
+2,Oak Bow,Sample item #2: oak bow used for demonstration and query testing.,83,72
+3,Bronze Dagger,Sample item #3: bronze dagger used for demonstration and query testing.,56,28
+4,Moonsteel Axe,Sample item #4: moonsteel axe used for demonstration and query testing.,44,12
+5,Ash Staff,Sample item #5: ash staff used for demonstration and query testing.,37,63
+6,Guard Spear,Sample item #6: guard spear used for demonstration and query testing.,25,14
+7,Rune Hammer,Sample item #7: rune hammer used for demonstration and query testing.,40,22
+8,Hunting Knife,Sample item #8: hunting knife used for demonstration and query testing.,9,21
+9,Glassblade,Sample item #9: glassblade used for demonstration and query testing.,46,95
+10,War Mace,Sample item #10: war mace used for demonstration and query testing.,55,16
+11,Longbow,Sample item #11: longbow used for demonstration and query testing.,31,37
+12,Twin Sabers,Sample item #12: twin sabers used for demonstration and query testing.,85,33
+13,Crystal Wand,Sample item #13: crystal wand used for demonstration and query testing.,47,86
+14,Tower Shield,Sample item #14: tower shield used for demonstration and query testing.,39,99
+15,Leather Jerkin,Sample item #15: leather jerkin used for demonstration and query testing.,90,47
+16,Chainmail Vest,Sample item #16: chainmail vest used for demonstration and query testing.,93,38
+17,Scale Armor,Sample item #17: scale armor used for demonstration and query testing.,70,37
+18,Traveler Cloak,Sample item #18: traveler cloak used for demonstration and query testing.,47,21
+19,Mana Flask,Sample item #19: mana flask used for demonstration and query testing.,27,27
+20,Healing Draught,Sample item #20: healing draught used for demonstration and query testing.,70,56
+21,Stamina Tonic,Sample item #21: stamina tonic used for demonstration and query testing.,7,9
+22,Field Ration,Sample item #22: field ration used for demonstration and query testing.,26,14
+23,Phoenix Feather,Sample item #23: phoenix feather used for demonstration and query testing.,85,69
+24,Silver Ore,Sample item #24: silver ore used for demonstration and query testing.,17,48
+25,Ancient Coin,Sample item #25: ancient coin used for demonstration and query testing.,7,21
+26,Enchanted Thread,Sample item #26: enchanted thread used for demonstration and query testing.,40,93
+27,Quest Seal,Sample item #27: quest seal used for demonstration and query testing.,77,89
+28,Torch Kit,Sample item #28: torch kit used for demonstration and query testing.,71,17
+29,Lockpick Set,Sample item #29: lockpick set used for demonstration and query testing.,61,82
+30,Scribe Scroll,Sample item #30: scribe scroll used for demonstration and query testing.,10,64
+31,Iron Sword Mk. 2,Sample item #31: iron sword mk. 2 used for demonstration and query testing.,42,41
+32,Oak Bow Mk. 2,Sample item #32: oak bow mk. 2 used for demonstration and query testing.,29,15
+33,Bronze Dagger Mk. 2,Sample item #33: bronze dagger mk. 2 used for demonstration and query testing.,18,84
+34,Moonsteel Axe Mk. 2,Sample item #34: moonsteel axe mk. 2 used for demonstration and query testing.,11,87
+35,Ash Staff Mk. 2,Sample item #35: ash staff mk. 2 used for demonstration and query testing.,46,43
+36,Guard Spear Mk. 2,Sample item #36: guard spear mk. 2 used for demonstration and query testing.,65,50
+37,Rune Hammer Mk. 2,Sample item #37: rune hammer mk. 2 used for demonstration and query testing.,65,87
+38,Hunting Knife Mk. 2,Sample item #38: hunting knife mk. 2 used for demonstration and query testing.,66,29
+39,Glassblade Mk. 2,Sample item #39: glassblade mk. 2 used for demonstration and query testing.,29,82
+40,War Mace Mk. 2,Sample item #40: war mace mk. 2 used for demonstration and query testing.,67,73
+41,Longbow Mk. 2,Sample item #41: longbow mk. 2 used for demonstration and query testing.,83,36
+42,Twin Sabers Mk. 2,Sample item #42: twin sabers mk. 2 used for demonstration and query testing.,63,8
+43,Crystal Wand Mk. 2,Sample item #43: crystal wand mk. 2 used for demonstration and query testing.,33,49
+44,Tower Shield Mk. 2,Sample item #44: tower shield mk. 2 used for demonstration and query testing.,78,61
+45,Leather Jerkin Mk. 2,Sample item #45: leather jerkin mk. 2 used for demonstration and query testing.,79,29
+46,Chainmail Vest Mk. 2,Sample item #46: chainmail vest mk. 2 used for demonstration and query testing.,21,21
+47,Scale Armor Mk. 2,Sample item #47: scale armor mk. 2 used for demonstration and query testing.,63,13
+48,Traveler Cloak Mk. 2,Sample item #48: traveler cloak mk. 2 used for demonstration and query testing.,13,11
+49,Mana Flask Mk. 2,Sample item #49: mana flask mk. 2 used for demonstration and query testing.,12,3
+50,Healing Draught Mk. 2,Sample item #50: healing draught mk. 2 used for demonstration and query testing.,3,22
+51,Stamina Tonic Mk. 2,Sample item #51: stamina tonic mk. 2 used for demonstration and query testing.,51,32
+52,Field Ration Mk. 2,Sample item #52: field ration mk. 2 used for demonstration and query testing.,45,24
+53,Phoenix Feather Mk. 2,Sample item #53: phoenix feather mk. 2 used for demonstration and query testing.,78,16
+54,Silver Ore Mk. 2,Sample item #54: silver ore mk. 2 used for demonstration and query testing.,23,100
+55,Ancient Coin Mk. 2,Sample item #55: ancient coin mk. 2 used for demonstration and query testing.,1,9
+56,Enchanted Thread Mk. 2,Sample item #56: enchanted thread mk. 2 used for demonstration and query testing.,58,66
+57,Quest Seal Mk. 2,Sample item #57: quest seal mk. 2 used for demonstration and query testing.,92,76
+58,Torch Kit Mk. 2,Sample item #58: torch kit mk. 2 used for demonstration and query testing.,96,86
+59,Lockpick Set Mk. 2,Sample item #59: lockpick set mk. 2 used for demonstration and query testing.,88,59
+60,Scribe Scroll Mk. 2,Sample item #60: scribe scroll mk. 2 used for demonstration and query testing.,30,5
+61,Iron Sword Mk. 3,Sample item #61: iron sword mk. 3 used for demonstration and query testing.,99,46
+62,Oak Bow Mk. 3,Sample item #62: oak bow mk. 3 used for demonstration and query testing.,6,3
+63,Bronze Dagger Mk. 3,Sample item #63: bronze dagger mk. 3 used for demonstration and query testing.,34,49
+64,Moonsteel Axe Mk. 3,Sample item #64: moonsteel axe mk. 3 used for demonstration and query testing.,69,49
+65,Ash Staff Mk. 3,Sample item #65: ash staff mk. 3 used for demonstration and query testing.,78,25
+66,Guard Spear Mk. 3,Sample item #66: guard spear mk. 3 used for demonstration and query testing.,29,60
+67,Rune Hammer Mk. 3,Sample item #67: rune hammer mk. 3 used for demonstration and query testing.,35,57
+68,Hunting Knife Mk. 3,Sample item #68: hunting knife mk. 3 used for demonstration and query testing.,14,63
+69,Glassblade Mk. 3,Sample item #69: glassblade mk. 3 used for demonstration and query testing.,75,90
+70,War Mace Mk. 3,Sample item #70: war mace mk. 3 used for demonstration and query testing.,4,72
+71,Longbow Mk. 3,Sample item #71: longbow mk. 3 used for demonstration and query testing.,72,75
+72,Twin Sabers Mk. 3,Sample item #72: twin sabers mk. 3 used for demonstration and query testing.,90,58
+73,Crystal Wand Mk. 3,Sample item #73: crystal wand mk. 3 used for demonstration and query testing.,5,6
+74,Tower Shield Mk. 3,Sample item #74: tower shield mk. 3 used for demonstration and query testing.,45,2
+75,Leather Jerkin Mk. 3,Sample item #75: leather jerkin mk. 3 used for demonstration and query testing.,89,14
+76,Chainmail Vest Mk. 3,Sample item #76: chainmail vest mk. 3 used for demonstration and query testing.,83,54
+77,Scale Armor Mk. 3,Sample item #77: scale armor mk. 3 used for demonstration and query testing.,25,20
+78,Traveler Cloak Mk. 3,Sample item #78: traveler cloak mk. 3 used for demonstration and query testing.,7,7
+79,Mana Flask Mk. 3,Sample item #79: mana flask mk. 3 used for demonstration and query testing.,32,95
+80,Healing Draught Mk. 3,Sample item #80: healing draught mk. 3 used for demonstration and query testing.,11,3
+81,Stamina Tonic Mk. 3,Sample item #81: stamina tonic mk. 3 used for demonstration and query testing.,49,36
+82,Field Ration Mk. 3,Sample item #82: field ration mk. 3 used for demonstration and query testing.,77,30
+83,Phoenix Feather Mk. 3,Sample item #83: phoenix feather mk. 3 used for demonstration and query testing.,90,45
+84,Silver Ore Mk. 3,Sample item #84: silver ore mk. 3 used for demonstration and query testing.,70,39
+85,Ancient Coin Mk. 3,Sample item #85: ancient coin mk. 3 used for demonstration and query testing.,78,92
+86,Enchanted Thread Mk. 3,Sample item #86: enchanted thread mk. 3 used for demonstration and query testing.,61,25
+87,Quest Seal Mk. 3,Sample item #87: quest seal mk. 3 used for demonstration and query testing.,59,77
+88,Torch Kit Mk. 3,Sample item #88: torch kit mk. 3 used for demonstration and query testing.,11,90
+89,Lockpick Set Mk. 3,Sample item #89: lockpick set mk. 3 used for demonstration and query testing.,87,3
+90,Scribe Scroll Mk. 3,Sample item #90: scribe scroll mk. 3 used for demonstration and query testing.,58,45
+91,Iron Sword Mk. 4,Sample item #91: iron sword mk. 4 used for demonstration and query testing.,59,15
+92,Oak Bow Mk. 4,Sample item #92: oak bow mk. 4 used for demonstration and query testing.,72,99
+93,Bronze Dagger Mk. 4,Sample item #93: bronze dagger mk. 4 used for demonstration and query testing.,55,50
+94,Moonsteel Axe Mk. 4,Sample item #94: moonsteel axe mk. 4 used for demonstration and query testing.,90,30
+95,Ash Staff Mk. 4,Sample item #95: ash staff mk. 4 used for demonstration and query testing.,72,42
+96,Guard Spear Mk. 4,Sample item #96: guard spear mk. 4 used for demonstration and query testing.,25,27
+97,Rune Hammer Mk. 4,Sample item #97: rune hammer mk. 4 used for demonstration and query testing.,25,81
+98,Hunting Knife Mk. 4,Sample item #98: hunting knife mk. 4 used for demonstration and query testing.,62,4
+99,Glassblade Mk. 4,Sample item #99: glassblade mk. 4 used for demonstration and query testing.,33,57
+100,War Mace Mk. 4,Sample item #100: war mace mk. 4 used for demonstration and query testing.,13,49
+101,Longbow Mk. 4,Sample item #101: longbow mk. 4 used for demonstration and query testing.,96,32
+102,Twin Sabers Mk. 4,Sample item #102: twin sabers mk. 4 used for demonstration and query testing.,61,19
+103,Crystal Wand Mk. 4,Sample item #103: crystal wand mk. 4 used for demonstration and query testing.,87,25
+104,Tower Shield Mk. 4,Sample item #104: tower shield mk. 4 used for demonstration and query testing.,7,2
+105,Leather Jerkin Mk. 4,Sample item #105: leather jerkin mk. 4 used for demonstration and query testing.,36,4
+106,Chainmail Vest Mk. 4,Sample item #106: chainmail vest mk. 4 used for demonstration and query testing.,21,15
+107,Scale Armor Mk. 4,Sample item #107: scale armor mk. 4 used for demonstration and query testing.,48,80
+108,Traveler Cloak Mk. 4,Sample item #108: traveler cloak mk. 4 used for demonstration and query testing.,21,73
+109,Mana Flask Mk. 4,Sample item #109: mana flask mk. 4 used for demonstration and query testing.,74,39
+110,Healing Draught Mk. 4,Sample item #110: healing draught mk. 4 used for demonstration and query testing.,20,49
+111,Stamina Tonic Mk. 4,Sample item #111: stamina tonic mk. 4 used for demonstration and query testing.,36,65
+112,Field Ration Mk. 4,Sample item #112: field ration mk. 4 used for demonstration and query testing.,39,54
+113,Phoenix Feather Mk. 4,Sample item #113: phoenix feather mk. 4 used for demonstration and query testing.,59,32
+114,Silver Ore Mk. 4,Sample item #114: silver ore mk. 4 used for demonstration and query testing.,52,12
+115,Ancient Coin Mk. 4,Sample item #115: ancient coin mk. 4 used for demonstration and query testing.,34,42
+116,Enchanted Thread Mk. 4,Sample item #116: enchanted thread mk. 4 used for demonstration and query testing.,43,41
+117,Quest Seal Mk. 4,Sample item #117: quest seal mk. 4 used for demonstration and query testing.,94,41
+118,Torch Kit Mk. 4,Sample item #118: torch kit mk. 4 used for demonstration and query testing.,21,9
+119,Lockpick Set Mk. 4,Sample item #119: lockpick set mk. 4 used for demonstration and query testing.,82,72
+120,Scribe Scroll Mk. 4,Sample item #120: scribe scroll mk. 4 used for demonstration and query testing.,40,41
+121,Iron Sword Mk. 5,Sample item #121: iron sword mk. 5 used for demonstration and query testing.,81,24
+122,Oak Bow Mk. 5,Sample item #122: oak bow mk. 5 used for demonstration and query testing.,32,70
+123,Bronze Dagger Mk. 5,Sample item #123: bronze dagger mk. 5 used for demonstration and query testing.,66,50
+124,Moonsteel Axe Mk. 5,Sample item #124: moonsteel axe mk. 5 used for demonstration and query testing.,12,20
+125,Ash Staff Mk. 5,Sample item #125: ash staff mk. 5 used for demonstration and query testing.,39,85
+126,Guard Spear Mk. 5,Sample item #126: guard spear mk. 5 used for demonstration and query testing.,62,78
+127,Rune Hammer Mk. 5,Sample item #127: rune hammer mk. 5 used for demonstration and query testing.,20,16
+128,Hunting Knife Mk. 5,Sample item #128: hunting knife mk. 5 used for demonstration and query testing.,30,65
+129,Glassblade Mk. 5,Sample item #129: glassblade mk. 5 used for demonstration and query testing.,23,10
+130,War Mace Mk. 5,Sample item #130: war mace mk. 5 used for demonstration and query testing.,51,87
+131,Longbow Mk. 5,Sample item #131: longbow mk. 5 used for demonstration and query testing.,31,82
+132,Twin Sabers Mk. 5,Sample item #132: twin sabers mk. 5 used for demonstration and query testing.,57,65
+133,Crystal Wand Mk. 5,Sample item #133: crystal wand mk. 5 used for demonstration and query testing.,78,40
+134,Tower Shield Mk. 5,Sample item #134: tower shield mk. 5 used for demonstration and query testing.,14,96
+135,Leather Jerkin Mk. 5,Sample item #135: leather jerkin mk. 5 used for demonstration and query testing.,67,97
+136,Chainmail Vest Mk. 5,Sample item #136: chainmail vest mk. 5 used for demonstration and query testing.,84,84
+137,Scale Armor Mk. 5,Sample item #137: scale armor mk. 5 used for demonstration and query testing.,75,16
+138,Traveler Cloak Mk. 5,Sample item #138: traveler cloak mk. 5 used for demonstration and query testing.,85,100
+139,Mana Flask Mk. 5,Sample item #139: mana flask mk. 5 used for demonstration and query testing.,52,39
+140,Healing Draught Mk. 5,Sample item #140: healing draught mk. 5 used for demonstration and query testing.,46,83
+141,Stamina Tonic Mk. 5,Sample item #141: stamina tonic mk. 5 used for demonstration and query testing.,53,87
+142,Field Ration Mk. 5,Sample item #142: field ration mk. 5 used for demonstration and query testing.,92,60
+143,Phoenix Feather Mk. 5,Sample item #143: phoenix feather mk. 5 used for demonstration and query testing.,91,31
+144,Silver Ore Mk. 5,Sample item #144: silver ore mk. 5 used for demonstration and query testing.,78,31
+145,Ancient Coin Mk. 5,Sample item #145: ancient coin mk. 5 used for demonstration and query testing.,57,22
+146,Enchanted Thread Mk. 5,Sample item #146: enchanted thread mk. 5 used for demonstration and query testing.,92,65
+147,Quest Seal Mk. 5,Sample item #147: quest seal mk. 5 used for demonstration and query testing.,31,27
+148,Torch Kit Mk. 5,Sample item #148: torch kit mk. 5 used for demonstration and query testing.,35,57
+149,Lockpick Set Mk. 5,Sample item #149: lockpick set mk. 5 used for demonstration and query testing.,60,40
+150,Scribe Scroll Mk. 5,Sample item #150: scribe scroll mk. 5 used for demonstration and query testing.,71,34
+151,Iron Sword Mk. 6,Sample item #151: iron sword mk. 6 used for demonstration and query testing.,12,61
+152,Oak Bow Mk. 6,Sample item #152: oak bow mk. 6 used for demonstration and query testing.,31,1
+153,Bronze Dagger Mk. 6,Sample item #153: bronze dagger mk. 6 used for demonstration and query testing.,94,14
+154,Moonsteel Axe Mk. 6,Sample item #154: moonsteel axe mk. 6 used for demonstration and query testing.,26,95
+155,Ash Staff Mk. 6,Sample item #155: ash staff mk. 6 used for demonstration and query testing.,67,12
+156,Guard Spear Mk. 6,Sample item #156: guard spear mk. 6 used for demonstration and query testing.,99,22
+157,Rune Hammer Mk. 6,Sample item #157: rune hammer mk. 6 used for demonstration and query testing.,12,87
+158,Hunting Knife Mk. 6,Sample item #158: hunting knife mk. 6 used for demonstration and query testing.,3,1
+159,Glassblade Mk. 6,Sample item #159: glassblade mk. 6 used for demonstration and query testing.,34,97
+160,War Mace Mk. 6,Sample item #160: war mace mk. 6 used for demonstration and query testing.,33,28
+161,Longbow Mk. 6,Sample item #161: longbow mk. 6 used for demonstration and query testing.,77,60
+162,Twin Sabers Mk. 6,Sample item #162: twin sabers mk. 6 used for demonstration and query testing.,52,62
+163,Crystal Wand Mk. 6,Sample item #163: crystal wand mk. 6 used for demonstration and query testing.,92,91
+164,Tower Shield Mk. 6,Sample item #164: tower shield mk. 6 used for demonstration and query testing.,100,92
+165,Leather Jerkin Mk. 6,Sample item #165: leather jerkin mk. 6 used for demonstration and query testing.,67,26
+166,Chainmail Vest Mk. 6,Sample item #166: chainmail vest mk. 6 used for demonstration and query testing.,83,56
+167,Scale Armor Mk. 6,Sample item #167: scale armor mk. 6 used for demonstration and query testing.,70,47
+168,Traveler Cloak Mk. 6,Sample item #168: traveler cloak mk. 6 used for demonstration and query testing.,70,10
+169,Mana Flask Mk. 6,Sample item #169: mana flask mk. 6 used for demonstration and query testing.,37,63
+170,Healing Draught Mk. 6,Sample item #170: healing draught mk. 6 used for demonstration and query testing.,10,89
+171,Stamina Tonic Mk. 6,Sample item #171: stamina tonic mk. 6 used for demonstration and query testing.,90,1
+172,Field Ration Mk. 6,Sample item #172: field ration mk. 6 used for demonstration and query testing.,67,49
+173,Phoenix Feather Mk. 6,Sample item #173: phoenix feather mk. 6 used for demonstration and query testing.,9,35
+174,Silver Ore Mk. 6,Sample item #174: silver ore mk. 6 used for demonstration and query testing.,95,62
+175,Ancient Coin Mk. 6,Sample item #175: ancient coin mk. 6 used for demonstration and query testing.,95,17
+176,Enchanted Thread Mk. 6,Sample item #176: enchanted thread mk. 6 used for demonstration and query testing.,84,10
+177,Quest Seal Mk. 6,Sample item #177: quest seal mk. 6 used for demonstration and query testing.,91,24
+178,Torch Kit Mk. 6,Sample item #178: torch kit mk. 6 used for demonstration and query testing.,61,96
+179,Lockpick Set Mk. 6,Sample item #179: lockpick set mk. 6 used for demonstration and query testing.,55,66
+180,Scribe Scroll Mk. 6,Sample item #180: scribe scroll mk. 6 used for demonstration and query testing.,90,62
+181,Iron Sword Mk. 7,Sample item #181: iron sword mk. 7 used for demonstration and query testing.,53,4
+182,Oak Bow Mk. 7,Sample item #182: oak bow mk. 7 used for demonstration and query testing.,46,68
+183,Bronze Dagger Mk. 7,Sample item #183: bronze dagger mk. 7 used for demonstration and query testing.,32,61
+184,Moonsteel Axe Mk. 7,Sample item #184: moonsteel axe mk. 7 used for demonstration and query testing.,16,89
+185,Ash Staff Mk. 7,Sample item #185: ash staff mk. 7 used for demonstration and query testing.,28,4
+186,Guard Spear Mk. 7,Sample item #186: guard spear mk. 7 used for demonstration and query testing.,73,65
+187,Rune Hammer Mk. 7,Sample item #187: rune hammer mk. 7 used for demonstration and query testing.,42,30
+188,Hunting Knife Mk. 7,Sample item #188: hunting knife mk. 7 used for demonstration and query testing.,79,81
+189,Glassblade Mk. 7,Sample item #189: glassblade mk. 7 used for demonstration and query testing.,38,40
+190,War Mace Mk. 7,Sample item #190: war mace mk. 7 used for demonstration and query testing.,26,71
+191,Longbow Mk. 7,Sample item #191: longbow mk. 7 used for demonstration and query testing.,66,91
+192,Twin Sabers Mk. 7,Sample item #192: twin sabers mk. 7 used for demonstration and query testing.,46,39
+193,Crystal Wand Mk. 7,Sample item #193: crystal wand mk. 7 used for demonstration and query testing.,60,83
+194,Tower Shield Mk. 7,Sample item #194: tower shield mk. 7 used for demonstration and query testing.,67,79
+195,Leather Jerkin Mk. 7,Sample item #195: leather jerkin mk. 7 used for demonstration and query testing.,88,72
+196,Chainmail Vest Mk. 7,Sample item #196: chainmail vest mk. 7 used for demonstration and query testing.,52,17
+197,Scale Armor Mk. 7,Sample item #197: scale armor mk. 7 used for demonstration and query testing.,59,77
+198,Traveler Cloak Mk. 7,Sample item #198: traveler cloak mk. 7 used for demonstration and query testing.,21,63
+199,Mana Flask Mk. 7,Sample item #199: mana flask mk. 7 used for demonstration and query testing.,43,18
+200,Healing Draught Mk. 7,Sample item #200: healing draught mk. 7 used for demonstration and query testing.,94,15
+201,Stamina Tonic Mk. 7,Sample item #201: stamina tonic mk. 7 used for demonstration and query testing.,28,59
+202,Field Ration Mk. 7,Sample item #202: field ration mk. 7 used for demonstration and query testing.,63,6
+203,Phoenix Feather Mk. 7,Sample item #203: phoenix feather mk. 7 used for demonstration and query testing.,59,9
+204,Silver Ore Mk. 7,Sample item #204: silver ore mk. 7 used for demonstration and query testing.,100,75
+205,Ancient Coin Mk. 7,Sample item #205: ancient coin mk. 7 used for demonstration and query testing.,40,53
+206,Enchanted Thread Mk. 7,Sample item #206: enchanted thread mk. 7 used for demonstration and query testing.,26,74
+207,Quest Seal Mk. 7,Sample item #207: quest seal mk. 7 used for demonstration and query testing.,28,57
+208,Torch Kit Mk. 7,Sample item #208: torch kit mk. 7 used for demonstration and query testing.,71,69
+209,Lockpick Set Mk. 7,Sample item #209: lockpick set mk. 7 used for demonstration and query testing.,29,73
+210,Scribe Scroll Mk. 7,Sample item #210: scribe scroll mk. 7 used for demonstration and query testing.,68,93
+211,Iron Sword Mk. 8,Sample item #211: iron sword mk. 8 used for demonstration and query testing.,28,40
+212,Oak Bow Mk. 8,Sample item #212: oak bow mk. 8 used for demonstration and query testing.,100,98
+213,Bronze Dagger Mk. 8,Sample item #213: bronze dagger mk. 8 used for demonstration and query testing.,50,75
+214,Moonsteel Axe Mk. 8,Sample item #214: moonsteel axe mk. 8 used for demonstration and query testing.,39,43
+215,Ash Staff Mk. 8,Sample item #215: ash staff mk. 8 used for demonstration and query testing.,63,74
+216,Guard Spear Mk. 8,Sample item #216: guard spear mk. 8 used for demonstration and query testing.,70,83
+217,Rune Hammer Mk. 8,Sample item #217: rune hammer mk. 8 used for demonstration and query testing.,86,52
+218,Hunting Knife Mk. 8,Sample item #218: hunting knife mk. 8 used for demonstration and query testing.,63,54
+219,Glassblade Mk. 8,Sample item #219: glassblade mk. 8 used for demonstration and query testing.,76,22
+220,War Mace Mk. 8,Sample item #220: war mace mk. 8 used for demonstration and query testing.,82,96
+221,Longbow Mk. 8,Sample item #221: longbow mk. 8 used for demonstration and query testing.,42,70
+222,Twin Sabers Mk. 8,Sample item #222: twin sabers mk. 8 used for demonstration and query testing.,29,54
+223,Crystal Wand Mk. 8,Sample item #223: crystal wand mk. 8 used for demonstration and query testing.,6,50
+224,Tower Shield Mk. 8,Sample item #224: tower shield mk. 8 used for demonstration and query testing.,25,77
+225,Leather Jerkin Mk. 8,Sample item #225: leather jerkin mk. 8 used for demonstration and query testing.,98,38
+226,Chainmail Vest Mk. 8,Sample item #226: chainmail vest mk. 8 used for demonstration and query testing.,41,40
+227,Scale Armor Mk. 8,Sample item #227: scale armor mk. 8 used for demonstration and query testing.,79,65
+228,Traveler Cloak Mk. 8,Sample item #228: traveler cloak mk. 8 used for demonstration and query testing.,49,40
+229,Mana Flask Mk. 8,Sample item #229: mana flask mk. 8 used for demonstration and query testing.,79,62
+230,Healing Draught Mk. 8,Sample item #230: healing draught mk. 8 used for demonstration and query testing.,82,39
+231,Stamina Tonic Mk. 8,Sample item #231: stamina tonic mk. 8 used for demonstration and query testing.,13,14
+232,Field Ration Mk. 8,Sample item #232: field ration mk. 8 used for demonstration and query testing.,24,30
+233,Phoenix Feather Mk. 8,Sample item #233: phoenix feather mk. 8 used for demonstration and query testing.,56,54
+234,Silver Ore Mk. 8,Sample item #234: silver ore mk. 8 used for demonstration and query testing.,14,11
+235,Ancient Coin Mk. 8,Sample item #235: ancient coin mk. 8 used for demonstration and query testing.,48,75
+236,Enchanted Thread Mk. 8,Sample item #236: enchanted thread mk. 8 used for demonstration and query testing.,71,39
+237,Quest Seal Mk. 8,Sample item #237: quest seal mk. 8 used for demonstration and query testing.,1,86
+238,Torch Kit Mk. 8,Sample item #238: torch kit mk. 8 used for demonstration and query testing.,35,12
+239,Lockpick Set Mk. 8,Sample item #239: lockpick set mk. 8 used for demonstration and query testing.,73,93
+240,Scribe Scroll Mk. 8,Sample item #240: scribe scroll mk. 8 used for demonstration and query testing.,46,10
