@@ -6,7 +6,7 @@ import streamlit as st
 from psycopg2.extras import RealDictCursor
 from psycopg2.pool import SimpleConnectionPool
 
-
+# Ensures connection to DB and creates minimum one connection with 5 total possible concurrent connections.
 @st.cache_resource
 def get_pool() -> SimpleConnectionPool:
     return SimpleConnectionPool(
@@ -18,7 +18,8 @@ def get_pool() -> SimpleConnectionPool:
         password=os.getenv("PGPASSWORD", "postgres"),
     )
 
-
+# Handles connection through the User_query_page and also commits quieres that worked, rolls back exception and makes sure regardels that the connection
+# goes back into the connection pool for other parts of the app to use.
 @contextmanager
 def get_conn():
     pool = get_pool()
@@ -32,13 +33,13 @@ def get_conn():
     finally:
         pool.putconn(conn)
 
-
+# opens cursor which is the object that sends SQL commands to the DB. runs SQL query passing values seperatly in params to prevent SQL injection.
 def fetch_df(sql, params=None) -> pd.DataFrame:
     with get_conn() as conn, conn.cursor(cursor_factory=RealDictCursor) as cur:
         cur.execute(sql, params)
         return pd.DataFrame(cur.fetchall())
 
-
+# used just for executing SQL queries (Insert, Update, Delete) not recieving anything
 def execute(sql, params=None):
     with get_conn() as conn, conn.cursor() as cur:
         cur.execute(sql, params)
@@ -88,6 +89,15 @@ def items_by_rarity(rarity_id):
         WHERE ir.rarity_id = %s ORDER BY i.name;
     """, (rarity_id,))
 
+def equipped_items(character_id):
+    return fetch_df("""
+        SELECT c.name AS character_name, i.name AS item_name, inv.quantity
+        FROM inventory inv JOIN characters c ON c.character_id = inv.character_id
+        JOIN items i ON i.item_id = inv.item_id
+        WHERE c.character_id = %s AND inv.equipped = TRUE
+        ORDER BY i.name;
+    """, (character_id,))
+
 def inventory_summary():
     return fetch_df("""
         SELECT c.character_id, c.name, COUNT(inv.inventory_id) AS distinct_inventory_entries,
@@ -119,16 +129,6 @@ def characters_by_race_and_class():
         GROUP BY r.race_id, r.race_name, t.type_id, t.game_class
         ORDER BY character_count DESC;
     """)
-
-def equipped_items(character_id):
-    return fetch_df("""
-        SELECT c.name AS character_name, i.name AS item_name, inv.quantity
-        FROM inventory inv JOIN characters c ON c.character_id = inv.character_id
-        JOIN items i ON i.item_id = inv.item_id
-        WHERE c.character_id = %s AND inv.equipped = TRUE
-        ORDER BY i.name;
-    """, (character_id,))
-
 
 # writes 
 def add_inventory(character_id, quantity, item_id, equipped):

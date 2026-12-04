@@ -20,6 +20,6 @@ images = [
 while True:
     for img in images:
         placeholder.image(img, use_container_width=True)
-        time.sleep(7)
+        time.sleep(4)
 
 
